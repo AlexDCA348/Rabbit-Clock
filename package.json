@@ -1,0 +1,16 @@
+{
+  "name": "rabbit-clock",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Réveil éducatif jour et nuit pour iPad, application web statique.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5"
+  }
+}
